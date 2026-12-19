@@ -29,7 +29,7 @@
 <a href="https://keras.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" alt="Keras" width="50" height="30"/> </a> 
 
 
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="[https://flask.palletsprojects.com/en/stable/_images/flask-horizontal.png](https://flask.palletsprojects.com/en/stable/_images/flask-name.svg)" alt="flask" width="100" height="30"/> </a>
+<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://flask.palletsprojects.com/en/stable/_images/flask-name.svg" alt="flask" width="100" height="30"/> </a>
 <a href="https://streamlit.io/" target="_blank" rel="noreferrer"> <img src="https://streamlit.io/images/brand/streamlit-mark-color.png" alt="Streamlit" width="50" height="30"/> </a> 
 
 <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="50" height="30"/> </a>
